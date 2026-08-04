@@ -1,10 +1,10 @@
-## Hi, I'm Pranav 👋
+## Hi, I'm Pranav 
 
 CSE undergrad in Pune. I build AI systems — and I care about the engineering *around* the model: evaluation, graceful degradation, traceability, and knowing when a plain function call beats an agent.
 
 ---
 
-### 🔭 What I'm building
+###  What I'm building
 
 **[Nexora](https://github.com/hopepranav08/nexora)** — a certifiable edge-AI compiler for RISC-V
 
@@ -22,7 +22,7 @@ A **RAG pipeline** over PubMed, PubChem, the Protein Data Bank and ClinicalTrial
 
 ---
 
-### 🧰 Tools
+###  Tools
 
 **AI** &nbsp;Python · LangChain · LangGraph · RAG · Pinecone · MCP · Cerebras · Groq · OpenAI
 
@@ -34,8 +34,8 @@ A **RAG pipeline** over PubMed, PubChem, the Protein Data Bank and ClinicalTrial
 
 ---
 
-### 📌 Elsewhere
+###  Elsewhere
 
-🏆 First prize, prompt-engineering competition (2026) &nbsp;·&nbsp; 🎓 Technical Co-ordinator, Meta Coders Club &nbsp;·&nbsp; 🎹 Indian classical harmonium
+ First prize, prompt-engineering competition (2026) &nbsp;·&nbsp; 🎓 Technical Co-ordinator, Meta Coders Club &nbsp;·&nbsp; 🎹 Indian classical harmonium
 
 [LinkedIn](https://www.linkedin.com/in/pranav-santosh-swami-8b82861b9/) &nbsp;·&nbsp; pranavswami077@gmail.com
