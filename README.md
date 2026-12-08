@@ -6,12 +6,6 @@ CSE undergrad in Pune. I build AI systems — and I care about the engineering *
 
 ###  What I'm building
 
-**[Nexora](https://github.com/hopepranav08/nexora)** — a certifiable edge-AI compiler for RISC-V
-
-An MLIR/xDSL compiler that lowers neural networks to RISC-V Vector C **and emits machine-checkable evidence about the code it generated** — traceability, memory certificates, timing bounds. Everyone can generate fast edge-AI code; almost nobody can prove anything about the code they generated. That gap is why AI stays out of certified systems like aircraft and medical devices.
-
-`194 tests · 100% coverage · pyright strict · CI on 2 OS × 2 Python versions`
-
 **[AuraLisAPI](https://github.com/hopepranav08/AuraLisAPI)** — autonomous zombie-API detection
 
 Finds deprecated endpoints still reachable in production and drives them to remediation — the failure mode behind the 2022 Optus breach. Built as a **LangGraph agent** with a deliberate human-approval interrupt before any enforcement action, fed by **nine eBPF programs** reading HTTP/TLS traffic at kernel level.
